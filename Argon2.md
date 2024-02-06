@@ -68,7 +68,7 @@ To perform a string hash, simply enter a string value in your command where you'
 
 # Using Argon2
 
-To utilize Argon2 in the same fashion as explained above in the section [Hashing Strings](#hashing-strings), simply specify `--algo argon2` as your desired hash function.
+To utilize Argon2 in the same fashion as explained above in the section [Hashing Strings](#hashing-strings), specify `--algo argon2` as your desired hash function.
 
 For our example, we will run
 
@@ -83,7 +83,7 @@ xsum --generate "This is my string" --algo argon2
 <br />
 
 ## Additional Parameters
-There are numerous parameters you can specify when hashing a password with Argon2. Before listing each one, here is a summary of what makes up Argon2
+There are numerous parameters you can specify when hashing a password with Argon2. The following is a summary of what makes up Argon2:
 
 | Parameter | Abbrev. | Min / Max Size | Usage |
 | --- | --- | --- | --- |
