@@ -21,7 +21,7 @@
   - [Lowercase hashes instead of uppercase](#lowercase-hashes-instead-of-uppercase)
   - [Show progress during generation](#show-progress-during-generation)
   - [Clear console before generating](#clear-console-before-generating)
-  - [Exclude specific file from hash generation](#exclude-specific-file-from-hash-generation)
+  - [Exclude specific file from generated hash digest](#exclude-specific-file-from-generated-hash-digest)
   - [Log progress to file (append)](#log-progress-to-file-append)
   - [Log progress to file (overwrite)](#log-progress-to-file-overwrite)
   - [Copy hash to clipboard](#copy-hash-to-clipboard)
@@ -118,7 +118,7 @@ xsum -g "X:\Path\To\Folder\Or\File" -a <ALGORITHM> -cl
 
 <br />
 
-## Exclude specific file from hash generation
+## Exclude specific file from generated hash digest
 Generate a hash digest but ignore a certain file which will not be included in the digest's list of files. The following command will exclude the file `myfile.txt` and ANY file which ends with `.dll`.
 
 ```shell
