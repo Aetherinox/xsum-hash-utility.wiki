@@ -170,5 +170,5 @@ Generate a hash digest. The example below shows how to structure a command using
 
 ```shell
 xsum --generate "X:\Path\To\Folder\Or\File" --algo <ALGORITHM> --clear --progress --output mylog.txt --overwrite --clipboard
-xsum -g "X:\Path\To\Folder\Or\File" -a <ALGORITHM> -cl --progress -o mylog.txt -w --c
+xsum -g "X:\Path\To\Folder\Or\File" -a <ALGORITHM> -cl -p -o mylog.txt -w --c
 ```
