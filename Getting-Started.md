@@ -17,7 +17,7 @@
 - [Step-by-Step](#step-by-step)
   - [Generate](#generate)
   - [Sign](#sign)
-- [Verify](#verify)
+  - [Verify](#verify)
     - [Self-Verification Mode](#self-verification-mode)
     - [Manual Verification](#manual-verification)
 
@@ -233,7 +233,7 @@ Review the section [Verify](#verify) for instructions on how the above files are
 
 <br />
 
-# Verify
+## Verify
 After you've generated a hash digest and signed your files, you can now release your project. 
 
 Along with all of the files for your project, you need to copy the two new generated files `*.txt.asc` and `*.txt.sig` and place them in the top-most root directory of your project. Typically they go in the same folder as your README.
