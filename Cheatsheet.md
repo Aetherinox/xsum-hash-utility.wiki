@@ -44,6 +44,7 @@ Generate a hash digest in the current directory with the default algorithm `SHA2
 
 ```shell
 xsum --generate
+xsum -g
 ```
 
 <br />
@@ -53,6 +54,7 @@ Generate a hash digest in the current directory with a specific algorithm
 
 ```shell
 xsum --generate --algo <ALGORITHM>
+xsum -g -a <ALGORITHM>
 ```
 
 <br />
@@ -63,6 +65,7 @@ Generate a hash digest in a specific directory elsewhere on your system using de
 ```shell
 xsum --generate "X:\Path\To\Folder\Or\File"
 xsum --generate --target "X:\Path\To\Folder\Or\File"
+xsum -g -t "X:\Path\To\Folder\Or\File"
 ```
 
 <br />
@@ -73,6 +76,7 @@ Generate a hash digest in a specific directory with a specific algorithm
 ```shell
 xsum --generate "X:\Path\To\Folder\Or\File" --algo <ALGORITHM>
 xsum --generate --target "X:\Path\To\Folder\Or\File" --algo <ALGORITHM>
+xsum -g -t "X:\Path\To\Folder\Or\File" -a <ALGORITHM>
 ```
 
 <br />
@@ -89,6 +93,7 @@ Generate a hash digest and use lowercase characters instead of uppercase.
 
 ```shell
 xsum --generate "X:\Path\To\Folder\Or\File" --algo <ALGORITHM> --lowercase
+xsum -g "X:\Path\To\Folder\Or\File" -a <ALGORITHM> -l
 ```
 
 <br />
@@ -98,6 +103,7 @@ Generate a hash digest and displays each step of the process in your console.
 
 ```shell
 xsum --generate "X:\Path\To\Folder\Or\File" --algo <ALGORITHM> --progress
+xsum -g "X:\Path\To\Folder\Or\File" -a <ALGORITHM> -p
 ```
 
 <br />
@@ -107,6 +113,7 @@ Generate a hash digest but wipe the console clear before it begins
 
 ```shell
 xsum --generate "X:\Path\To\Folder\Or\File" --algo <ALGORITHM> --clear
+xsum -g "X:\Path\To\Folder\Or\File" -a <ALGORITHM> -cl
 ```
 
 <br />
@@ -116,6 +123,7 @@ Generate a hash digest but ignore a certain file which will not be included in t
 
 ```shell
 xsum --generate "X:\Path\To\Folder\Or\File" --algo <ALGORITHM> --exclude myfile.txt --exclude *.dll
+xsum -g "X:\Path\To\Folder\Or\File" -a <ALGORITHM> -e myfile.txt -e *.dll
 ```
 
 <br />
@@ -125,6 +133,7 @@ Generate a hash digest and log each step to a specified log file. If the log fil
 
 ```shell
 xsum --generate "X:\Path\To\Folder\Or\File" --algo <ALGORITHM> --output mylog.txt
+xsum -g "X:\Path\To\Folder\Or\File" -a <ALGORITHM> -o mylog.txt
 ```
 
 <br />
@@ -134,6 +143,7 @@ Generate a hash digest and log each step to a specified log file. If the log fil
 
 ```shell
 xsum --generate "X:\Path\To\Folder\Or\File" --algo <ALGORITHM> --output mylog.txt --overwrite
+xsum -g "X:\Path\To\Folder\Or\File" -a <ALGORITHM> -o mylog.txt -w
 ```
 
 <br />
@@ -143,6 +153,7 @@ Generate a hash digest, if the target files are a folder or string, the generate
 
 ```shell
 xsum --generate "X:\Path\To\Folder\Or\File" --algo <ALGORITHM> --clipboard
+xsum -g "X:\Path\To\Folder\Or\File" -a <ALGORITHM> -c
 ```
 
 <br />
@@ -159,4 +170,5 @@ Generate a hash digest. The example below shows how to structure a command using
 
 ```shell
 xsum --generate "X:\Path\To\Folder\Or\File" --algo <ALGORITHM> --clear --progress --output mylog.txt --overwrite --clipboard
+xsum -g "X:\Path\To\Folder\Or\File" -a <ALGORITHM> -cl --progress -o mylog.txt -w --c
 ```
