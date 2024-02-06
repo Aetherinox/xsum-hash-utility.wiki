@@ -1,1 +1,155 @@
-Cheatsheet
+<p align="center"><img src="images/banner.png" width="860"></p>
+<h1 align="center"><b>Cheatsheet</b></h1>
+
+<div align="center">
+
+![Version](https://img.shields.io/github/v/tag/Aetherinox/xsum-shahash-utility?logo=GitHub&label=version&color=ba5225) ![Downloads](https://img.shields.io/github/downloads/Aetherinox/xsum-shahash-utility/total) ![Repo Size](https://img.shields.io/github/repo-size/Aetherinox/xsum-shahash-utility?label=size&color=59702a) ![Last Commit)](https://img.shields.io/github/last-commit/Aetherinox/xsum-shahash-utility?color=b43bcc) [![Hits](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2FAetherinox%2Fxsum-hash-utility&count_bg=%2379C83D&title_bg=%23555555&icon=&icon_color=%23E7E7E7&title=views&edge_flat=false)](https://hits.seeyoufarm.com)
+
+</div>
+
+<br />
+
+---
+
+<br />
+
+- [Generate](#generate)
+  - [Current directory - default algorithm](#current-directory---default-algorithm)
+  - [Current directory - specified algorithm](#current-directory---specified-algorithm)
+  - [Specific directory - default algorithm](#specific-directory---default-algorithm)
+  - [Specific directory - specific algorithm](#specific-directory---specific-algorithm)
+  - [Lowercase hashes instead of uppercase](#lowercase-hashes-instead-of-uppercase)
+  - [Show progress during generation](#show-progress-during-generation)
+  - [Clear console before generating](#clear-console-before-generating)
+  - [Exclude specific file from hash generation](#exclude-specific-file-from-hash-generation)
+  - [Log progress to file (append)](#log-progress-to-file-append)
+  - [Log progress to file (overwrite)](#log-progress-to-file-overwrite)
+  - [Copy hash to clipboard](#copy-hash-to-clipboard)
+  - [Combo Example](#combo-example)
+
+<br />
+
+---
+
+<br />
+
+# Generate
+The following are a list of examples for generating a new hash digest. Some commands have multiple ways of executing them.
+
+<br />
+
+## Current directory - default algorithm
+Generate a hash digest in the current directory with the default algorithm `SHA256`
+
+
+```shell
+xsum --generate
+```
+
+<br />
+
+## Current directory - specified algorithm
+Generate a hash digest in the current directory with a specific algorithm
+
+```shell
+xsum --generate --algo <ALGORITHM>
+```
+
+<br />
+
+## Specific directory - default algorithm
+Generate a hash digest in a specific directory elsewhere on your system using default algorithm `SHA256`
+
+```shell
+xsum --generate "X:\Path\To\Folder\Or\File"
+xsum --generate --target "X:\Path\To\Folder\Or\File"
+```
+
+<br />
+
+## Specific directory - specific algorithm
+Generate a hash digest in a specific directory with a specific algorithm
+
+```shell
+xsum --generate "X:\Path\To\Folder\Or\File" --algo <ALGORITHM>
+xsum --generate --target "X:\Path\To\Folder\Or\File" --algo <ALGORITHM>
+```
+
+<br />
+
+## Lowercase hashes instead of uppercase
+Generate a hash digest but use lowercase characters instead of uppercase
+
+```shell
+xsum --generate "X:\Path\To\Folder\Or\File" --algo <ALGORITHM> --lowercase
+```
+
+<br />
+
+## Show progress during generation
+Generate a hash digest and display each step of the process
+
+```shell
+xsum --generate "X:\Path\To\Folder\Or\File" --algo <ALGORITHM> --progress
+```
+
+<br />
+
+## Clear console before generating
+Generate a hash digest but wipe the console clear before it begins
+
+```shell
+xsum --generate "X:\Path\To\Folder\Or\File" --algo <ALGORITHM> --clear
+```
+
+<br />
+
+## Exclude specific file from hash generation
+Generate a hash digest but ignore a certain file which will not be included in the digest's list of files. The following command will exclude the file `myfile.txt` and ANY file which ends with `.dll`.
+
+```shell
+xsum --generate "X:\Path\To\Folder\Or\File" --algo <ALGORITHM> --exclude myfile.txt --exclude *.dll
+```
+
+<br />
+
+## Log progress to file (append)
+Generate a hash digest and log each step to a specified log file. If the log file does not exist, it will be created. If the file already exists, the new log entries will be added to the bottom of the existing log file.
+
+```shell
+xsum --generate "X:\Path\To\Folder\Or\File" --algo <ALGORITHM> --output mylog.txt
+```
+
+<br />
+
+## Log progress to file (overwrite)
+Generate a hash digest and log each step to a specified log file. If the log file does not exist, it will be created. If the file already exists, everything in the log file will be deleted and a fresh log will be written to.
+
+```shell
+xsum --generate "X:\Path\To\Folder\Or\File" --algo <ALGORITHM> --output mylog.txt --overwrite
+```
+
+<br />
+
+## Copy hash to clipboard
+Generate a hash digest, if the target files are a folder or string, the generated hash will be copied to your Windows clipboard. If the target is a list of files, the "sum" of all the files will be turned into a single hash.
+
+```shell
+xsum --generate "X:\Path\To\Folder\Or\File" --algo <ALGORITHM> --clipboard
+```
+
+<br />
+
+## Combo Example
+Generate a hash digest. The example below shows how to structure a command using many of the commands available.
+- Generate hash
+- Use specific algorithm
+- Clear console before executing
+- Show progress
+- Log progress to file `mylog.txt`
+  - Overwrite anything currently in log file
+- Copy resulting hash to clipboard
+
+```shell
+xsum --generate "X:\Path\To\Folder\Or\File" --algo <ALGORITHM> --clear --progress --output mylog.txt --overwrite --clipboard
+```
