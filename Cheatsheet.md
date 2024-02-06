@@ -15,7 +15,7 @@
 
 - [Generate](#generate)
   - [Current directory - default algorithm](#current-directory---default-algorithm)
-  - [Current directory - specified algorithm](#current-directory---specified-algorithm)
+  - [Current directory - specific algorithm](#current-directory---specific-algorithm)
   - [Specific directory - default algorithm](#specific-directory---default-algorithm)
   - [Specific directory - specific algorithm](#specific-directory---specific-algorithm)
   - [Lowercase hashes instead of uppercase](#lowercase-hashes-instead-of-uppercase)
@@ -48,7 +48,7 @@ xsum --generate
 
 <br />
 
-## Current directory - specified algorithm
+## Current directory - specific algorithm
 Generate a hash digest in the current directory with a specific algorithm
 
 ```shell
