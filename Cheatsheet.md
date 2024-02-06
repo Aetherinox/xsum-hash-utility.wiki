@@ -78,7 +78,14 @@ xsum --generate --target "X:\Path\To\Folder\Or\File" --algo <ALGORITHM>
 <br />
 
 ## Lowercase hashes instead of uppercase
-Generate a hash digest but use lowercase characters instead of uppercase
+Generate a hash digest and use lowercase characters instead of uppercase.
+
+| Setting | Example |
+| --- | --- |
+| `Default` | `1D3EF8698281E7CF7371D1554AFEF5872B39F96C26DA772210A33DA041BA1183` |
+| `Lowercase` | `1d3ef8698281e7cf7371d1554afef5872b39f96c26da772210a33da041ba1183` |
+
+<br />
 
 ```shell
 xsum --generate "X:\Path\To\Folder\Or\File" --algo <ALGORITHM> --lowercase
@@ -87,7 +94,7 @@ xsum --generate "X:\Path\To\Folder\Or\File" --algo <ALGORITHM> --lowercase
 <br />
 
 ## Show progress during generation
-Generate a hash digest and display each step of the process
+Generate a hash digest and displays each step of the process in your console.
 
 ```shell
 xsum --generate "X:\Path\To\Folder\Or\File" --algo <ALGORITHM> --progress
