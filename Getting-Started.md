@@ -1,4 +1,4 @@
-<p align="center"><img src="images/banner.png" width="860"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/Aetherinox/xsum-hash-utility/main/Docs/images/banner.png" width="860"></p>
 <h1 align="center"><b>Getting Started</b></h1>
 
 <div align="center">
@@ -155,12 +155,12 @@ gpg --list-keys
 Next, go to your project folder where you generated your hash digest (`*.txt`) in the previous [Generate](#generate) step above. Then execute the following command to create a **Clearsigned GPG Signature:**
 
 ```
-xsum --sign --target SHA256.txt --key AF42F10AB
+xsum --sign --target SHA256.txt --key F42F10AB
 ```
 
 <br />
 
-<p align="center"><img style="width: 55%;text-align: center;border: 1px solid #353535;" src="images\getting-started\gs-sign-8.png"></p>
+<p align="center"><img style="width: 55%;text-align: center;border: 1px solid #353535;" src="images\getting-started\gs-sign-10.png"></p>
 
 <br />
 
@@ -285,13 +285,17 @@ xsum --verify --digest SHA256.txt.asc
 
 <br />
 
-<p align="center"><img style="width: 55%;text-align: center;border: 1px solid #353535;" src="images\getting-started\gs-sign-9.png"></p>
+<p align="center"><img style="width: 55%;text-align: center;border: 1px solid #353535;" src="images\getting-started\gs-sign-11.png"></p>
 
 <br />
 
+The xSum `--verify` command above will confirm two things:
+1. Checks the project's file hashes against the hash digest generated (`*.txt.asc`)
+2. Verifies the hash digest `*.txt.asc` is signed with a valid GPG key and compares it to the deteched signature file `*.txt.sig`. It then returns the status.
+
 <br />
 
-To verify that the signed hash digest file is properly signed by the developer, you can execute:
+If you'd like to manually verify the GPG key using `gpg.exe`, you can execute:
 
 ```shell
 gpg --verify SHA256.txt.sig SHA256.txt.asc
@@ -299,7 +303,7 @@ gpg --verify SHA256.txt.sig SHA256.txt.asc
 
 <br />
 
-The above command should output something similar to below, however, it will contain your own GPG key information:
+This however, is not required unless you wish to just verify it using GPG instead of xSum. The above command should output something similar to below, however, it will contain your own GPG key information:
 
 ```
 gpg: Signature made 2/6/2024 01:00:00 AM Timezone

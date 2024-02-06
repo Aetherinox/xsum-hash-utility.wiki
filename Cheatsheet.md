@@ -1,4 +1,4 @@
-<p align="center"><img src="images/banner.png" width="860"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/Aetherinox/xsum-hash-utility/main/Docs/images/banner.png" width="860"></p>
 <h1 align="center"><b>Cheatsheet</b></h1>
 
 <div align="center">
@@ -13,6 +13,11 @@
 
 <br />
 
+- [General](#general)
+  - [Help](#help)
+  - [List Ignored Files](#list-ignored-files)
+  - [List GPG Keys](#list-gpg-keys)
+  - [Diagnostics](#diagnostics)
 - [Generate](#generate)
   - [Current directory - default algorithm](#current-directory---default-algorithm)
   - [Current directory - specific algorithm](#current-directory---specific-algorithm)
@@ -26,6 +31,60 @@
   - [Log progress to file (overwrite)](#log-progress-to-file-overwrite)
   - [Copy hash to clipboard](#copy-hash-to-clipboard)
   - [Combo Example](#combo-example)
+
+<br />
+
+---
+
+<br />
+
+<br />
+
+# General
+Overall generic commands that preform various tasks
+
+<br />
+
+## Help
+Displas help, command list, and examples
+
+```shell
+xsum --help
+xsum -h
+xsum /?
+xsum ?
+```
+
+<br />
+
+## List Ignored Files
+Will display a list of default files ignored during hash digest generation.
+
+```shell
+xsum --ignores
+```
+
+<br />
+
+## List GPG Keys
+Displays a list of all the GPG keys on your system.
+
+```shell
+xsum --list-keys
+```
+
+<br />
+
+## Diagnostics
+Lists various diagnostic properties including:
+- Path to executable
+- Registered ignores
+- Registered algorithms
+- GPG status
+
+```shell
+xsum --diag
+```
 
 <br />
 
