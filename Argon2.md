@@ -13,8 +13,15 @@ Argon 2<p align="center"><img src="https://raw.githubusercontent.com/Aetherinox/
 
 <br />
 
-
-
+- [Purpose](#purpose)
+- [Hashing Strings](#hashing-strings)
+- [Using Argon2](#using-argon2)
+  - [Additional Parameters](#additional-parameters)
+    - [Memory](#memory)
+    - [Hash Length](#hash-length)
+    - [Salt](#salt)
+    - [Iterations](#iterations)
+    - [Threads / Parallelism](#threads--parallelism)
 
 <br />
 
