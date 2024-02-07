@@ -13,7 +13,9 @@ Argon 2<p align="center"><img src="https://raw.githubusercontent.com/Aetherinox/
 
 <br />
 
-- [Purpose](#purpose)
+- [About](#about)
+  - [Cryptographic Hash Functions](#cryptographic-hash-functions)
+  - [Key Derivation Functions](#key-derivation-functions)
 - [Hashing Strings](#hashing-strings)
 - [Using Argon2](#using-argon2)
   - [Additional Parameters](#additional-parameters)
@@ -29,7 +31,7 @@ Argon 2<p align="center"><img src="https://raw.githubusercontent.com/Aetherinox/
 
 <br />
 
-# Purpose
+# About
 xSum's primary intended purpose is to create an application which includes a large variety of cryptographic hash functions in order to generate hash tables / digests for your released projects.
 
 On top of xSum generating hash tables for your application, it also has the ability to hash strings. 
@@ -41,11 +43,46 @@ xSum has been designed to accept one of three types of input:
 
 <br />
 
-If xSum detects that you have input a string which is not a valid folder or file, it will output the hash associated to that string.
+If xSum detects your input as a string which is not a valid folder or file, it will output the hash associated to that string.
 
 Hashing functions such as SHA, CRC, Blake, and MD5 are known as **Cryptographic Hash Functions**. These are checksums which protect against malicious changes to a file.
 
-Argon2 on the other hand is a memory-hard password hashing function which can be used to hash passwords for credential storage, key derivation, or other applications. It's also known as a **Key Derivation Function**. Argon2 has become popular thanks to programs like [KeePassXC](https://keepassxc.org/) and [Bitwarden](https://bitwarden.com/), which are popular Password Management software titles.
+Argon2 on the other hand is known as a **Key Derivation Function**, which is a memory-hard password hashing function that can be used to hash passwords for credential storage, key derivation, or other applications. 
+
+Argon2 has become popular thanks to programs like [KeePassXC](https://keepassxc.org/) and [Bitwarden](https://bitwarden.com/), which are popular Password Managers. Argon2 belongs in the same category as [PBKDF2](https://en.wikipedia.org/wiki/PBKDF2) and [Scrypt](https://en.wikipedia.org/wiki/Scrypt).
+
+The following is a list of functions broken up by categories:
+
+<br />
+
+## Cryptographic Hash Functions
+
+| Algorithm | Sizes |
+| --- | --- |
+| MD2, MD4, MD5 | |
+| SHA-0 | |
+| SHA-1 | |
+| SHA-2 | 224, 256, 384, 512, 512-224, 512-256 |
+| SHA-3 | 128, 224, 256, 384, 512 |
+| GOST 34.11-94 |
+| GOST R 34.11-2012 [Streebog] | 256, 512 |
+| RIPEMD | 128, 256, 256, 320 |
+| Blake2B | 160, 256, 384, 512 |
+| Blake2S | 128, 160, 224, 256 |
+| Blake2BP |
+| Blake2SP |
+| Blake3 |
+| Keccak | 224, 256, 288, 384, 512 |
+
+<br />
+
+## Key Derivation Functions
+
+| Algorithm | Variants |
+| --- | --- |
+| PBKDF2 | |
+| Argon2 | 2i, 2d, 2id |
+| Scrypt |  |
 
 <br />
 
