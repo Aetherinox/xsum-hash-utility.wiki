@@ -56,6 +56,9 @@ The following is a list of functions broken up by categories:
 <br />
 
 ## Cryptographic Hash Functions
+These are utilized by xSum to create hashes for files, folders, and strings which will be used to create a hash digest.
+
+<br />
 
 | Algorithm | Sizes |
 | --- | --- |
@@ -77,6 +80,9 @@ The following is a list of functions broken up by categories:
 <br />
 
 ## Key Derivation Functions
+These are used by xSum for string hashing only, not for creating file hash digests.
+
+<br />
 
 | Algorithm | Variants |
 | --- | --- |
